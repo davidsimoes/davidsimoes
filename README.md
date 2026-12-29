@@ -2,7 +2,7 @@
 
 Hi, I'm David. I run sales and a company, and I build the system I work in. I built it for my own work, then opened it to the team: sales, project leads and management at Sounds Good Agency now work on the same agents and the same written procedures.
 
-### Latest: Answer Pages
+### Start here: Answer Pages
 
 Claude answers with a page on claude.ai that you decide on. You choose, react and comment right on the page, and Claude reads your answers back. Nothing to copy, nothing to paste.
 
@@ -33,6 +33,8 @@ Mostly private, so here is what each part does.
 ### Open source
 
 - [**Answer Pages**](https://github.com/davidsimoes/answer-pages): Claude answers with a page you decide on, and reads your answers back.
+- [**Ask Me First**](https://github.com/davidsimoes/ask-me-first): Claude asks you only what is yours to decide, and looks up the rest itself.
+- [**Fresh Eyes**](https://github.com/davidsimoes/fresh-eyes): auditors who never saw your conversation check a plan or a build against the files on disk, and score it.
 - [claude-skills-shared](https://github.com/davidsimoes/claude-skills-shared): the skills I use every day, in one place. The ones people use most become products of their own.
 
 [LinkedIn](https://www.linkedin.com/in/davidjsimoes/) · hello@davidjose.net
