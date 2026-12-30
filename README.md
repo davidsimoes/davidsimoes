@@ -37,6 +37,7 @@ Mostly private, so here is what each part does.
 - [**Answer Pages**](https://github.com/davidsimoes/answer-pages): Claude answers with a page you decide on, and reads your answers back.
 - [**Ask Me First**](https://github.com/davidsimoes/ask-me-first): Claude asks you only what is yours to decide, and looks up the rest itself.
 - [**Fresh Eyes**](https://github.com/davidsimoes/fresh-eyes): AI auditors that never saw your conversation can check a plan or a build against the files on disk, and score it.
+- [**E-shop kit**](https://github.com/davidsimoes/hzb-eshop-kit), in Czech: guides and [free tools](https://hzb.davidjose.net) for starting a small online shop. You can also hand the whole kit to your own AI.
 - [claude-skills-shared](https://github.com/davidsimoes/claude-skills-shared): the skills I use every day, in one place. The ones people use most become products of their own.
 
 [LinkedIn](https://www.linkedin.com/in/davidjsimoes/) · hello@davidjose.net
