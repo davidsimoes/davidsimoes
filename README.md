@@ -1,6 +1,6 @@
 <img src="images/hero.png" alt="David Simões, Brno, Czechia. I opened Czechia and Slovakia for Shopify. I built the agency that did it, and run its sales on AI I built. Founder. Commercial leader. AI-driven operator." width="640">
 
-Hi, I'm David. I run sales and a company, and I build the system I work in. I built it for my own work, then opened it to the team: sales, project leads and management at Sounds Good Agency now work on the same agents and the same written procedures.
+Hi, I'm David. I founded an agency and I run its sales, and I build the system I work in. I built it for my own work, then opened it to the team: sales, project leads and management at Sounds Good Agency now work on the same agents and the same written procedures.
 
 ### Start here: Answer Pages
 
